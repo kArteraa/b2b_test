@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#1a1a1a"/>
+  <rect x="60" y="50" width="80" height="80" rx="8" fill="#2B407F" opacity="0.5"/>
+  <rect x="70" y="60" width="35" height="35" rx="4" fill="#668BFC"/>
+  <rect x="110" y="60" width="20" height="35" rx="4" fill="#364F9E"/>
+  <rect x="70" y="100" width="60" height="20" rx="4" fill="#364F9E"/>
+  <text x="100" y="160" text-anchor="middle" fill="#666" font-size="11" font-family="sans-serif">Office 2024</text>
+</svg>
